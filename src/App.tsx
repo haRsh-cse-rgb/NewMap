@@ -54,6 +54,9 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+      <div className="w-full text-center text-[11px] text-gray-500 py-1 bg-transparent">
+        © {new Date().getFullYear()} Rescons Solutions Private Limited. All rights reserved.
+      </div>
       <div className="h-screen flex flex-col">
         <header className="bg-white shadow-md border-b border-gray-200 z-10">
           <div className="max-w-7xl mx-auto px-4 py-2">

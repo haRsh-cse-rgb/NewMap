@@ -82,7 +82,7 @@ define(['./workbox-fa6cb374'], (function (workbox) { 'use strict';
     "revision": "3ca0b8505b4bec776b69afdba2768812"
   }, {
     "url": "index.html",
-    "revision": "0.srtssivti"
+    "revision": "0.89fh4u560is"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
@@ -101,7 +101,7 @@ define(['./workbox-fa6cb374'], (function (workbox) { 'use strict';
   }), 'GET');
   workbox.registerRoute(({
     url
-  }) => url.hostname.includes("raw.githubusercontent.com"), new workbox.StaleWhileRevalidate({
+  }) => url.hostname.includes("raw.githubusercontent.com") || url.hostname.includes("gist.githubusercontent.com"), new workbox.StaleWhileRevalidate({
     "cacheName": "geojson-data",
     plugins: [new workbox.ExpirationPlugin({
       maxEntries: 50,
