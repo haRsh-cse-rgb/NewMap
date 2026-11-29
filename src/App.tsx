@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import MapView from './components/MapView';
 import SearchBar from './components/SearchBar';
 import FilterPanel from './components/FilterPanel';
@@ -211,6 +212,7 @@ function App() {
           />
         )}
       </div>
+      <Analytics />
     </div>
   );
 }
